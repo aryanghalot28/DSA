@@ -80,6 +80,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryanghalot28/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/aryanghalot28/DSA/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/aryanghalot28/DSA/tree/master/0043-multiply-strings) |
+| [0125-valid-palindrome](https://github.com/aryanghalot28/DSA/tree/master/0125-valid-palindrome) |
 | [0402-remove-k-digits](https://github.com/aryanghalot28/DSA/tree/master/0402-remove-k-digits) |
 | [0504-base-7](https://github.com/aryanghalot28/DSA/tree/master/0504-base-7) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aryanghalot28/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -97,6 +98,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aryanghalot28/DSA/tree/master/0042-trapping-rain-water) |
+| [0125-valid-palindrome](https://github.com/aryanghalot28/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/aryanghalot28/DSA/tree/master/0189-rotate-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanghalot28/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanghalot28/DSA/tree/master/0977-squares-of-a-sorted-array) |
