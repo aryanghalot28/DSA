@@ -31,6 +31,7 @@
 | [0001-two-sum](https://github.com/aryanghalot28/DSA/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryanghalot28/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aryanghalot28/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0242-valid-anagram](https://github.com/aryanghalot28/DSA/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/aryanghalot28/DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/aryanghalot28/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanghalot28/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -81,6 +82,7 @@
 | [0022-generate-parentheses](https://github.com/aryanghalot28/DSA/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/aryanghalot28/DSA/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/aryanghalot28/DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/aryanghalot28/DSA/tree/master/0242-valid-anagram) |
 | [0402-remove-k-digits](https://github.com/aryanghalot28/DSA/tree/master/0402-remove-k-digits) |
 | [0504-base-7](https://github.com/aryanghalot28/DSA/tree/master/0504-base-7) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aryanghalot28/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -105,6 +107,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/aryanghalot28/DSA/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanghalot28/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
