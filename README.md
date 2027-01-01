@@ -16,6 +16,7 @@
 | [0137-single-number-ii](https://github.com/aryanghalot28/DSA/tree/master/0137-single-number-ii) |
 | [0189-rotate-array](https://github.com/aryanghalot28/DSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/aryanghalot28/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/aryanghalot28/DSA/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/aryanghalot28/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryanghalot28/DSA/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/aryanghalot28/DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -32,6 +33,7 @@
 | [0001-two-sum](https://github.com/aryanghalot28/DSA/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryanghalot28/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/aryanghalot28/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0217-contains-duplicate](https://github.com/aryanghalot28/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/aryanghalot28/DSA/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/aryanghalot28/DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/aryanghalot28/DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -109,6 +111,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/aryanghalot28/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/aryanghalot28/DSA/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanghalot28/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
