@@ -25,6 +25,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/aryanghalot28/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanghalot28/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryanghalot28/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1929-concatenation-of-array](https://github.com/aryanghalot28/DSA/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -92,6 +93,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/aryanghalot28/DSA/tree/master/0043-multiply-strings) |
 | [0735-asteroid-collision](https://github.com/aryanghalot28/DSA/tree/master/0735-asteroid-collision) |
+| [1929-concatenation-of-array](https://github.com/aryanghalot28/DSA/tree/master/1929-concatenation-of-array) |
 ## Interactive
 |  |
 | ------- |
